@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-11-24-20261124-charms-crafts-club-wms@wms-wolfops
+DTSTAMP:20261124T112001Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Charms & Crafts club (WMS)
+DESCRIPTION:The Charms & Crafts club is meeting today in room 127 during AS
+ P 1 and 2. Students can make a bracelet\, make a craft\, or bring their ow
+ n craft. Questions: Ms. Portillo.\nSource: https://williamsburg.apsva.us/p
+ ost/11-24-2026/
+LOCATION:Williamsburg Middle School\, room 127
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

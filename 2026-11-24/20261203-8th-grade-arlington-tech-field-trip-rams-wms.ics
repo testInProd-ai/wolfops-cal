@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-11-24-20261203-8th-grade-arlington-tech-field-trip-rams-wms@wms-wo
+ lfops
+DTSTAMP:20261124T112001Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:8th grade Arlington Tech field trip: Rams (WMS)
+DESCRIPTION:8th grade class-wide field trip to Arlington Tech\, now located
+  in the Grace Hopper Center. Rams: December 3. Signed permission slips mus
+ t be returned by Monday\, November 30\, to attend. Questions: Mr. Gardner.
+ \nSource: https://williamsburg.apsva.us/post/11-24-2026/
+LOCATION:Arlington Tech at the Grace Hopper Center
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

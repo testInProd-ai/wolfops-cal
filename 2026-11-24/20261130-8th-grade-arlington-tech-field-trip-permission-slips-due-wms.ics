@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-11-24-20261130-8th-grade-arlington-tech-field-trip-permission-slip
+ s-due-wms@wms-wolfops
+DTSTAMP:20261124T112001Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:8th grade Arlington Tech field trip permission slips due (WMS)
+DESCRIPTION:Signed permission slips for the 8th grade class-wide field trip
+  to Arlington Tech (Grace Hopper Center) must be returned by Monday\, Nove
+ mber 30\, to attend. Cavaliers: December 1\; Patriots: December 2\; Rams: 
+ December 3. Questions or another copy of the slip: Mr. Gardner.\nSource: h
+ ttps://williamsburg.apsva.us/post/11-24-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
