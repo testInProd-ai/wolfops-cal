@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+X-LIC-LOCATION:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-01-20261201-girls-basketball-last-home-game-vs-jefferson-wms@wm
+ s-wolfops
+DTSTAMP:20261201T112216Z
+DTSTART;TZID=America/New_York:20261201T153000
+DTEND;TZID=America/New_York:20261201T170000
+SUMMARY:Girls' basketball last home game vs. Jefferson (WMS)
+DESCRIPTION:Last home game of the season for the Williamsburg Middle School
+  girls' basketball team against Jefferson Middle School\, main gym\, 3:30 
+ PM. It is also the 8th graders' last home game as middle schoolers.\nSourc
+ e: https://williamsburg.apsva.us/post/12-1-2026/
+LOCATION:Williamsburg Middle School\, main gym
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

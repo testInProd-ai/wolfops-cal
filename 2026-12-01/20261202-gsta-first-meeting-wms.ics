@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-20261202-gsta-first-meeting-wms@wms-wolfops
+DTSTAMP:20261201T112216Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:GSTA first meeting (WMS)
+DESCRIPTION:The Gay\, Straight\, and Trans Alliance (GSTA) will host its fi
+ rst meeting of the year this Wednesday during ASP 1 in room 124. The club 
+ is a safe and supportive environment for students and allies of the LGBTQI
+ A+ community to gather\, celebrate\, and find opportunities for activism. 
+ Questions: Ms. Hogwood.\nSource: https://williamsburg.apsva.us/post/12-1-2
+ 026/
+LOCATION:Williamsburg Middle School\, room 124
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

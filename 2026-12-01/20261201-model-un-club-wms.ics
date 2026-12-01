@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-20261201-model-un-club-wms@wms-wolfops
+DTSTAMP:20261201T112216Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Model UN Club (WMS)
+DESCRIPTION:The Williamsburg Middle School Model UN Club is meeting today i
+ n room C105 during ASP 1. Participants will prepare for their upcoming con
+ ference at Dorothy Hamm and practice parliamentary procedures. Questions: 
+ Mr. McDermott.\nSource: https://williamsburg.apsva.us/post/12-1-2026/
+LOCATION:Williamsburg Middle School\, room C105
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

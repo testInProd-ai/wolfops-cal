@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-01-20261201-talk-about-books-club-tab-wms@wms-wolfops
+DTSTAMP:20261201T112216Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Talk about Books Club (TAB) (WMS)
+DESCRIPTION:The Talk about Books Club (TAB) is meeting today during all gra
+ de-level lunches in the library. Questions: Ms. Tan.\nSource: https://will
+ iamsburg.apsva.us/post/12-1-2026/
+LOCATION:Williamsburg Middle School\, library
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
