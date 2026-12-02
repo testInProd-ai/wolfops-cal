@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-02-20261203-future-business-leaders-of-america-wms@wms-wolfops
+DTSTAMP:20261202T112542Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Future Business Leaders of America (WMS)
+DESCRIPTION:Future Business Leaders of America meets this Thursday\, Decemb
+ er 3\, during ASP 1 in room 136. Questions: Ms. Briones.\nSource: https://
+ williamsburg.apsva.us/post/12-2-2026/
+LOCATION:Williamsburg Middle School\, room 136
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

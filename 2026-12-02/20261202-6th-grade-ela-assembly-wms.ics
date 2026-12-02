@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-02-20261202-6th-grade-ela-assembly-wms@wms-wolfops
+DTSTAMP:20261202T112542Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:6th grade ELA assembly (WMS)
+DESCRIPTION:The 6th grade ELA team is hosting a special assembly for the en
+ tire grade today during 6th and 7th periods. When 5th period is over\, stu
+ dents should go to their locker and put everything away (iPads\, books\, w
+ ater bottles\, and anything else)\, then proceed to their 6th period class
+ room. Their teacher will escort them to the auditorium. Questions: Ms. Pos
+ t.\nSource: https://williamsburg.apsva.us/post/12-2-2026/
+LOCATION:Williamsburg Middle School\, auditorium
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
