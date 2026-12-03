@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-03-20261204-picture-make-up-day-wms@wms-wolfops
+DTSTAMP:20261203T112115Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Picture Make-Up Day (WMS)
+DESCRIPTION:Picture Make-Up Day is Friday\, December 4\, in the Auxiliary G
+ ym. Students who missed the first picture day can go down\; for a retake\,
+  bring the unwanted picture packet to exchange. Students who do not take a
+  picture will not be included in the Williamsburg Middle School yearbook. 
+ Questions: Mr. Hall.\nSource: https://williamsburg.apsva.us/post/12-3-2026/
+LOCATION:Williamsburg Middle School\, Auxiliary Gym
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
