@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-20261204-best-buddies-club-wms@wms-wolfops
+DTSTAMP:20261204T112518Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Best Buddies Club (WMS)
+DESCRIPTION:Best Buddies Club is meeting this morning\, Friday\, December 4
+ \, in the main gym. Participants should check in with their TA teachers fi
+ rst\, then go to the gym.\nSource: https://williamsburg.apsva.us/post/12-4
+ -2026/
+LOCATION:Williamsburg Middle School\, main gym
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

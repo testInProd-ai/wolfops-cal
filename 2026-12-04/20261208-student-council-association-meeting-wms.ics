@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-04-20261208-student-council-association-meeting-wms@wms-wolfops
+DTSTAMP:20261204T112518Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Student Council Association meeting (WMS)
+DESCRIPTION:The Williamsburg Middle School Student Council Association meet
+ s Tuesday\, December 8\, during ASP 1 in room 104. Participants will share
+  SCA logos\, slogans\, and mission statements\, and create signs for Winte
+ r Spirit Week later this month. Questions: Mr. Klink.\nSource: https://wil
+ liamsburg.apsva.us/post/12-4-2026/
+LOCATION:Williamsburg Middle School\, room 104
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
