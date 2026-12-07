@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-07-20261207-pta-book-fair-wms@wms-wolfops
+DTSTAMP:20261207T111841Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261212
+SUMMARY:PTA Book Fair (WMS)
+DESCRIPTION:The annual PTA-sponsored Book Fair is at Williamsburg Middle Sc
+ hool Monday\, December 7\, through Friday\, December 11\, in the library. 
+ Students will visit with their English and Reading classes\, and may also 
+ go before TA\, during lunch\, and after school. Hours: Monday\, December 7
+ \, 12:00 PM to 4:30 PM\; Tuesday\, December 8\, 7:40 AM to 4:30 PM\; Wedne
+ sday\, December 9\, 7:40 AM to 12:30 PM\; Thursday\, December 10\, 7:40 AM
+  to 8:00 PM\, including Family Day from 2:35 PM to 8:00 PM\; Friday\, Dece
+ mber 11\, 7:40 AM to 3:00 PM (the Book Fair closes at 3:00 PM). The Book F
+ air will also be open before and after the Williamsburg Middle School Wint
+ er Choir Concert on Thursday.\nSource: https://williamsburg.apsva.us/post/
+ 12-7-2026/
+LOCATION:Williamsburg Middle School\, library
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

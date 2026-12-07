@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-07-20261214-winter-break-spirit-week-wms@wms-wolfops
+DTSTAMP:20261207T111841Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Break Spirit Week (WMS)
+DESCRIPTION:Williamsburg Middle School Winter Break Spirit Week runs Monday
+ \, December 14\, through Tuesday\, December 22. Each day has a unique them
+ e\, and everyone is encouraged to dress up. Themes: Monday\, December 14\,
+  Canadian Tuxedo Day\; Tuesday\, December 15\, Flannel/Lumberjack Day\; We
+ dnesday\, December 16\, Polar Express/PJ Day\; Thursday\, December 17\, Fr
+ osty Day\; Friday\, December 18\, Doomsday (Marvel Character Day)\; Monday
+ \, December 21\, Color Wars Day\; Tuesday\, December 22\, Holiday Attire D
+ ay. Questions: Mr. Klink.\nSource: https://williamsburg.apsva.us/post/12-7
+ -2026/
+LOCATION:Williamsburg Middle School
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
