@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-08-20261210-mathcounts-competition-wms@wms-wolfops
+DTSTAMP:20261208T112549Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mathcounts Competition (WMS)
+DESCRIPTION:The school Mathcounts Competition is Thursday\, December 10\, i
+ n room 218 during ASP 1 and 2. This competition will determine who represe
+ nts Williamsburg Middle School in next February's chapter competition. All
+  interested students are welcome to participate\, even if they have not at
+ tended any previous meetings. Questions: Ms. Rixey\, or if a student is un
+ able to attend on Thursday and would like to reschedule.\nSource: https://
+ williamsburg.apsva.us/post/12-8-2026/
+LOCATION:Williamsburg Middle School\, room 218
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
