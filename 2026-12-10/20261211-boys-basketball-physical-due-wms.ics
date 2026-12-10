@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-10-20261211-boys-basketball-physical-due-wms@wms-wolfops
+DTSTAMP:20261210T111750Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Boys basketball physical due (WMS)
+DESCRIPTION:Students trying out for boys basketball must submit their physi
+ cal by Friday\, December 11. No exceptions. Tryouts begin Monday\, Decembe
+ r 14. Students can check the list outside the Activities Office to see if 
+ they are cleared to try out\, and should scan the QR code to be cleared. S
+ ee Ms. Hogwood with any questions.\nSource: https://williamsburg.apsva.us/
+ post/12-10-2026/
+LOCATION:Williamsburg Middle School
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
