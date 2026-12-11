@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-20261211-pta-book-fair-last-day-wms@wms-wolfops
+DTSTAMP:20261211T112536Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:PTA Book Fair last day (WMS)
+DESCRIPTION:Today\, Friday\, December 11\, is the last day of the annual PT
+ A-sponsored Book Fair in the Williamsburg Middle School library. Students 
+ can stop by during lunch or after school.\nSource: https://williamsburg.ap
+ sva.us/post/12-11-2026/
+LOCATION:Williamsburg Middle School\, library
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

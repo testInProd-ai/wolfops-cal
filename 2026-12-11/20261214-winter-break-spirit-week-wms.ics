@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-20261214-winter-break-spirit-week-wms@wms-wolfops
+DTSTAMP:20261211T112536Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261223
+SUMMARY:Winter Break Spirit Week (WMS)
+DESCRIPTION:Williamsburg Middle School Winter Break Spirit Week runs Monday
+ \, December 14\, through Tuesday\, December 22. Each day has a unique them
+ e\, and everyone is encouraged to dress up. The first theme on Monday\, De
+ cember 14\, is Canadian Tuxedo Day: wear denim on denim. See Mr. Klink for
+  more information.\nSource: https://williamsburg.apsva.us/post/12-11-2026/
+LOCATION:Williamsburg Middle School
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

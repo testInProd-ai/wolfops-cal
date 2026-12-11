@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WMS Wolf Ops//Morning Digest//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-20261211-open-gym-wms@wms-wolfops
+DTSTAMP:20261211T112536Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Open Gym (WMS)
+DESCRIPTION:The PE department is hosting an Open Gym session today\, Friday
+ \, December 11\, during ASP 1. There is no late bus today\, so students ne
+ ed to arrange their own transportation home. See Ms. Hogwood or Mr. Schutz
+  with any questions.\nSource: https://williamsburg.apsva.us/post/12-11-202
+ 6/
+LOCATION:Williamsburg Middle School
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
